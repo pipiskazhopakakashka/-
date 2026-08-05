@@ -1,0 +1,23 @@
+{
+  "name": "-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipiskazhopakakashka/-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pipiskazhopakakashka/-/issues"
+  },
+  "homepage": "https://github.com/pipiskazhopakakashka/-#readme",
+  "dependencies": {
+    "sharp": "^0.35.3"
+  }
+}
